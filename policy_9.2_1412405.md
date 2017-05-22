@@ -49,5 +49,25 @@ Sau đó ta gán nhãn GH:NS cho những chi tiêu thuộc dự án của
 
 Đối tượng truy cập bảng CHITIEU là trưởng chi nhánh nên ta sẽ gắn label cho những user nào là trưởng chi nhánh.
 Ví dụ:
+`BEGIN sa_user_admin.set_user_labels `
+
+`(policy_name => 'duan_ols', `
+
+`user_name       => 'TC003001', `
+
+`max_read_label => 'BM:NS', `
+
+`max_write_label => 'BM:NS', `
+
+`min_write_label => 'GH', `
+
+`def_label   => 'BM:NS', `
+
+`row_label  => 'BM:NS'); `
+
+`END; `
+
+Ở đây TC003001 là trưởng chi nhánh thuộc phòng ban nhân sự nên nhãn max_read_label cao nhất đọc được những dữ liệu bí mật nhưng chỉ thuộc phòng ban nhân sự. Khi select trên bảng dữ liệu, nhãn của TC003001 sẽ được so sánh với nhãn từng dòng trong bảng CHITIEU. Do session level của TC003001 cao hơn hoặc bằng data label và compartment của user chứa toàn bộ compartment của data label nên những dòng dữ liệu thỏa sẽ được lọc hiển thị
+
 
 
