@@ -13,10 +13,3 @@ Có 5 chi nhánh với mã lần lượt là: 001, 002, 003, 004, 005.
 ## Phòng ban
 Mỗi chi nhánh có 2 phòng ban với mã lần lượt là xxx0, xxx1. Trong đó, xxx là mã chi nhánh mà phòng ban đó thuộc về.
 
-# Tạo USER
-Câu lệnh tạo User:
- CREATE USER "&lt;USER NAME&gt;" IDENTIFIED BY "&lt;PASSWORD&gt;"; 
-
-# Tạo ROLE
-Câu lệnh tạo Role:
- CREATE ROLE "&lt;ROLE NAME&gt;";  
