@@ -1,4 +1,4 @@
-# Tổng quan về dữ liệu được khởi tạo
+## Tổng quan về dữ liệu được khởi tạo
 * User GD000001, GD000002, GD000003, GD000004, GD000005 là Giám Đốc
 * User TP001002, TP002002, TP003002, TP004002, TP005002 là Trưởng Phòng
 * User TC001001, TC002001, TC003001, TC004001, TC005001 là Trưởng Chi Nhánh
@@ -8,6 +8,6 @@ Câu lệnh tạo User:
  CREATE USER "USER NAME" IDENTIFIED BY "PASSWORD"; 
 ## Tạo ROLE
 Câu lệnh tạo Role:
- CREATE ROLE "<ROLE NAME<>>"; 
+ CREATE ROLE "<ROLE NAME>"; 
 
 
