@@ -7,7 +7,7 @@
 ***
 #### 1.  Tạo tài khoản cho các nhân viên trong bảng Nhân Viên. Tên tài khoản trùng với mã nhân viên. Tạo ít nhất 5 tài khoản cho mỗi vị trí: trưởng dự án, trưởng phòng, trưởng chi nhánh, nhân viên, giám đốc và ít nhất 5 dòng cho các bảng dữ liệu còn lại.
 ***
-# **Policy_01_1412356**
+## **Policy_01_1412356**
 ##  Tạo User: 
 #### Câu lệnh tạo User:  
 >`CREATE USER <USER NAME> IDENTIFIED BY <PASSWORD>;`
@@ -33,7 +33,7 @@
 ***
 #### 2.  Tạo các role cho các vị trí phù hợp cho công ty.
 ***
-# **Policy_02_1412405**
+## **Policy_02_1412405**
 ## Tạo Role
 #### Câu lệnh tạo Role:
 >`CREATE ROLE <ROLE NAME>;`
