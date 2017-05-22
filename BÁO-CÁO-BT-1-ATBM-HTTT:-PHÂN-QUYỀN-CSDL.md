@@ -8,6 +8,6 @@ Câu lệnh tạo User:
  CREATE USER "USER NAME" IDENTIFIED BY "PASSWORD"; 
 ## Tạo ROLE
 Câu lệnh tạo Role:
- CREATE ROLE "<><ROLE NAME>"; 
+ CREATE ROLE "<ROLE NAME><>"; 
 
 
