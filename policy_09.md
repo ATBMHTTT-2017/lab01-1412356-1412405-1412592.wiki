@@ -1,4 +1,4 @@
-##1. Policy_9.1_1412356
+## 1. Policy_9.1_1412356
 ***
 
 
@@ -84,7 +84,8 @@ group_num  => 10,
 parent_name => NULL); 
 END; `
 
-#2. Policy_9.2_1412405_1412592
+# 2. Policy_9.2_1412405_1412592
+***
 
 ## 2.1 Tạo nhãn
 Một nhãn dữ liệu bất kỳ đều có cú pháp sau LEVEL : COMPARTMENT1,...COMPARTMENTn : GROUP1,...,GROUPn
@@ -103,7 +104,7 @@ Câu lệnh tạo nhãn:
 
 `END;`
 
-# 2.2 Áp dụng policy lên bảng dữ liệu
+## 2.2 Áp dụng policy lên bảng dữ liệu
 Theo yêu cầu đề Trưởng chi nhánh được phép truy xuất tất cả dữ liệu chi tiêu của dự án của tất cả các phòng ban thuộc quyền quản lý của mình nên ta thực hiện cài chính sách lên bảng CHITIEU
 
 `BEGIN` 
@@ -132,7 +133,7 @@ Sau đó ta gán nhãn GH:NS cho những chi tiêu thuộc dự án của
 
 `WHERE duan IN (SELECT maDA FROM atbmhtttdba.DUAN WHERE phongchutri LIKE '%1');`
 
-# 2.3 Gắn label cho user
+## 2.3 Gắn label cho user
 
 Đối tượng truy cập bảng CHITIEU là trưởng chi nhánh nên ta sẽ gắn label cho những user nào là trưởng chi nhánh.
 Ví dụ:
@@ -156,7 +157,7 @@ Ví dụ:
 
 Ở đây TC003001 là trưởng chi nhánh thuộc phòng ban nhân sự nên nhãn max_read_label cao nhất đọc được những dữ liệu bí mật nhưng chỉ thuộc phòng ban nhân sự. Khi select trên bảng dữ liệu, nhãn của TC003001 sẽ được so sánh với nhãn từng dòng trong bảng CHITIEU. Do session level của TC003001 cao hơn hoặc bằng data label và compartment của user chứa toàn bộ compartment của data label nên những dòng dữ liệu thỏa sẽ được lọc hiển thị
 
-#3. Policy_9.3_1412356
+# 3. Policy_9.3_1412356
 
 ## 3.1 Áp dụng policy lên bảng dữ liệu
 Theo yêu cầu đề Trưởng chi nhánh Hà Nội được phép truy xuất dữ liệu của chi nhánh Hà Nội và tất cả các chi nhánh khác nên ta thực hiện cài chính sách lên bảng DUAN
