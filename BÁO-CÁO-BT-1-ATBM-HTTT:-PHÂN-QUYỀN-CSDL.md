@@ -31,10 +31,10 @@
 * Các bảng Dự Án, Chi Tiêu và Phân Công có 5 dòng dữ liệu.  
 
 ***
-##### 2.  Tạo các role cho các vị trí phù hợp cho công ty.
+#### 2.  Tạo các role cho các vị trí phù hợp cho công ty.
 ***
 # **Policy_02_1412405**
-## Tạo ROLE 
+## Tạo Role
 #### Câu lệnh tạo Role:
 >`CREATE ROLE <ROLE NAME>;`
  * Ví dụ từ mã nguồn:
